@@ -417,6 +417,7 @@
 | [0234-palindrome-linked-list](https://github.com/aayushks38/LeetCode/tree/master/0234-palindrome-linked-list) |
 | [0682-baseball-game](https://github.com/aayushks38/LeetCode/tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/aayushks38/LeetCode/tree/master/0735-asteroid-collision) |
+| [0897-increasing-order-search-tree](https://github.com/aayushks38/LeetCode/tree/master/0897-increasing-order-search-tree) |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/aayushks38/LeetCode/tree/master/1944-number-of-visible-people-in-a-queue) |
 ## Monotonic Stack
 |  |
@@ -440,6 +441,7 @@
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/aayushks38/LeetCode/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/aayushks38/LeetCode/tree/master/0543-diameter-of-binary-tree) |
 | [0563-binary-tree-tilt](https://github.com/aayushks38/LeetCode/tree/master/0563-binary-tree-tilt) |
+| [0897-increasing-order-search-tree](https://github.com/aayushks38/LeetCode/tree/master/0897-increasing-order-search-tree) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -513,6 +515,7 @@
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/aayushks38/LeetCode/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/aayushks38/LeetCode/tree/master/0543-diameter-of-binary-tree) |
 | [0563-binary-tree-tilt](https://github.com/aayushks38/LeetCode/tree/master/0563-binary-tree-tilt) |
+| [0897-increasing-order-search-tree](https://github.com/aayushks38/LeetCode/tree/master/0897-increasing-order-search-tree) |
 ## Binary Tree
 |  |
 | ------- |
@@ -528,6 +531,7 @@
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/aayushks38/LeetCode/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/aayushks38/LeetCode/tree/master/0543-diameter-of-binary-tree) |
 | [0563-binary-tree-tilt](https://github.com/aayushks38/LeetCode/tree/master/0563-binary-tree-tilt) |
+| [0897-increasing-order-search-tree](https://github.com/aayushks38/LeetCode/tree/master/0897-increasing-order-search-tree) |
 ## Recursion
 |  |
 | ------- |
@@ -596,4 +600,8 @@
 | ------- |
 | [0543-diameter-of-binary-tree](https://github.com/aayushks38/LeetCode/tree/master/0543-diameter-of-binary-tree) |
 | [0563-binary-tree-tilt](https://github.com/aayushks38/LeetCode/tree/master/0563-binary-tree-tilt) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0897-increasing-order-search-tree](https://github.com/aayushks38/LeetCode/tree/master/0897-increasing-order-search-tree) |
 <!---LeetCode Topics End-->
