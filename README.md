@@ -42,6 +42,7 @@
 | [0485-max-consecutive-ones](https://github.com/aayushks38/LeetCode/tree/master/0485-max-consecutive-ones) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/aayushks38/LeetCode/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0566-reshape-the-matrix](https://github.com/aayushks38/LeetCode/tree/master/0566-reshape-the-matrix) |
+| [0621-task-scheduler](https://github.com/aayushks38/LeetCode/tree/master/0621-task-scheduler) |
 | [0682-baseball-game](https://github.com/aayushks38/LeetCode/tree/master/0682-baseball-game) |
 | [0704-binary-search](https://github.com/aayushks38/LeetCode/tree/master/0704-binary-search) |
 | [0735-asteroid-collision](https://github.com/aayushks38/LeetCode/tree/master/0735-asteroid-collision) |
@@ -192,6 +193,7 @@
 | [0268-missing-number](https://github.com/aayushks38/LeetCode/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/aayushks38/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/aayushks38/LeetCode/tree/master/0532-k-diff-pairs-in-an-array) |
+| [0621-task-scheduler](https://github.com/aayushks38/LeetCode/tree/master/0621-task-scheduler) |
 | [0891-sum-of-subsequence-widths](https://github.com/aayushks38/LeetCode/tree/master/0891-sum-of-subsequence-widths) |
 | [0912-sort-an-array](https://github.com/aayushks38/LeetCode/tree/master/0912-sort-an-array) |
 | [1840-maximum-building-height](https://github.com/aayushks38/LeetCode/tree/master/1840-maximum-building-height) |
@@ -218,6 +220,7 @@
 | [0349-intersection-of-two-arrays](https://github.com/aayushks38/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [0424-longest-repeating-character-replacement](https://github.com/aayushks38/LeetCode/tree/master/0424-longest-repeating-character-replacement) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/aayushks38/LeetCode/tree/master/0532-k-diff-pairs-in-an-array) |
+| [0621-task-scheduler](https://github.com/aayushks38/LeetCode/tree/master/0621-task-scheduler) |
 | [0752-open-the-lock](https://github.com/aayushks38/LeetCode/tree/master/0752-open-the-lock) |
 | [2352-equal-row-and-column-pairs](https://github.com/aayushks38/LeetCode/tree/master/2352-equal-row-and-column-pairs) |
 | [2363-merge-similar-items](https://github.com/aayushks38/LeetCode/tree/master/2363-merge-similar-items) |
@@ -253,6 +256,7 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/aayushks38/LeetCode/tree/master/0169-majority-element) |
+| [0621-task-scheduler](https://github.com/aayushks38/LeetCode/tree/master/0621-task-scheduler) |
 | [2748-number-of-beautiful-pairs](https://github.com/aayushks38/LeetCode/tree/master/2748-number-of-beautiful-pairs) |
 | [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/aayushks38/LeetCode/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
 ## Linked List
@@ -358,12 +362,14 @@
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0621-task-scheduler](https://github.com/aayushks38/LeetCode/tree/master/0621-task-scheduler) |
 | [0912-sort-an-array](https://github.com/aayushks38/LeetCode/tree/master/0912-sort-an-array) |
 | [2500-delete-greatest-value-in-each-row](https://github.com/aayushks38/LeetCode/tree/master/2500-delete-greatest-value-in-each-row) |
 ## Greedy
 |  |
 | ------- |
 | [0134-gas-station](https://github.com/aayushks38/LeetCode/tree/master/0134-gas-station) |
+| [0621-task-scheduler](https://github.com/aayushks38/LeetCode/tree/master/0621-task-scheduler) |
 | [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/aayushks38/LeetCode/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
 ## Least Common Multiple
 |  |
