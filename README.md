@@ -113,6 +113,7 @@
 | [0752-open-the-lock](https://github.com/aayushks38/LeetCode/tree/master/0752-open-the-lock) |
 | [0831-masking-personal-information](https://github.com/aayushks38/LeetCode/tree/master/0831-masking-personal-information) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/aayushks38/LeetCode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+| [2785-sort-vowels-in-a-string](https://github.com/aayushks38/LeetCode/tree/master/2785-sort-vowels-in-a-string) |
 ## Math
 |  |
 | ------- |
@@ -209,6 +210,7 @@
 | [2363-merge-similar-items](https://github.com/aayushks38/LeetCode/tree/master/2363-merge-similar-items) |
 | [2500-delete-greatest-value-in-each-row](https://github.com/aayushks38/LeetCode/tree/master/2500-delete-greatest-value-in-each-row) |
 | [2551-put-marbles-in-bags](https://github.com/aayushks38/LeetCode/tree/master/2551-put-marbles-in-bags) |
+| [2785-sort-vowels-in-a-string](https://github.com/aayushks38/LeetCode/tree/master/2785-sort-vowels-in-a-string) |
 | [2943-maximize-area-of-square-hole-in-grid](https://github.com/aayushks38/LeetCode/tree/master/2943-maximize-area-of-square-hole-in-grid) |
 | [3169-count-days-without-meetings](https://github.com/aayushks38/LeetCode/tree/master/3169-count-days-without-meetings) |
 ## Hash Table
