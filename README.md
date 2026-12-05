@@ -78,6 +78,7 @@
 | [2428-maximum-sum-of-an-hourglass](https://github.com/aayushks38/LeetCode/tree/master/2428-maximum-sum-of-an-hourglass) |
 | [2482-difference-between-ones-and-zeros-in-row-and-column](https://github.com/aayushks38/LeetCode/tree/master/2482-difference-between-ones-and-zeros-in-row-and-column) |
 | [2500-delete-greatest-value-in-each-row](https://github.com/aayushks38/LeetCode/tree/master/2500-delete-greatest-value-in-each-row) |
+| [2551-put-marbles-in-bags](https://github.com/aayushks38/LeetCode/tree/master/2551-put-marbles-in-bags) |
 | [2570-merge-two-2d-arrays-by-summing-values](https://github.com/aayushks38/LeetCode/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
 | [2614-prime-in-diagonal](https://github.com/aayushks38/LeetCode/tree/master/2614-prime-in-diagonal) |
 | [2639-find-the-width-of-columns-of-a-grid](https://github.com/aayushks38/LeetCode/tree/master/2639-find-the-width-of-columns-of-a-grid) |
@@ -204,6 +205,7 @@
 | [1840-maximum-building-height](https://github.com/aayushks38/LeetCode/tree/master/1840-maximum-building-height) |
 | [2363-merge-similar-items](https://github.com/aayushks38/LeetCode/tree/master/2363-merge-similar-items) |
 | [2500-delete-greatest-value-in-each-row](https://github.com/aayushks38/LeetCode/tree/master/2500-delete-greatest-value-in-each-row) |
+| [2551-put-marbles-in-bags](https://github.com/aayushks38/LeetCode/tree/master/2551-put-marbles-in-bags) |
 | [2943-maximize-area-of-square-hole-in-grid](https://github.com/aayushks38/LeetCode/tree/master/2943-maximize-area-of-square-hole-in-grid) |
 | [3169-count-days-without-meetings](https://github.com/aayushks38/LeetCode/tree/master/3169-count-days-without-meetings) |
 ## Hash Table
@@ -370,12 +372,14 @@
 | [0621-task-scheduler](https://github.com/aayushks38/LeetCode/tree/master/0621-task-scheduler) |
 | [0912-sort-an-array](https://github.com/aayushks38/LeetCode/tree/master/0912-sort-an-array) |
 | [2500-delete-greatest-value-in-each-row](https://github.com/aayushks38/LeetCode/tree/master/2500-delete-greatest-value-in-each-row) |
+| [2551-put-marbles-in-bags](https://github.com/aayushks38/LeetCode/tree/master/2551-put-marbles-in-bags) |
 ## Greedy
 |  |
 | ------- |
 | [0134-gas-station](https://github.com/aayushks38/LeetCode/tree/master/0134-gas-station) |
 | [0621-task-scheduler](https://github.com/aayushks38/LeetCode/tree/master/0621-task-scheduler) |
 | [0881-boats-to-save-people](https://github.com/aayushks38/LeetCode/tree/master/0881-boats-to-save-people) |
+| [2551-put-marbles-in-bags](https://github.com/aayushks38/LeetCode/tree/master/2551-put-marbles-in-bags) |
 | [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/aayushks38/LeetCode/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
 ## Least Common Multiple
 |  |
