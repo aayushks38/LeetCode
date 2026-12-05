@@ -65,6 +65,7 @@
 | [1450-number-of-students-doing-homework-at-a-given-time](https://github.com/aayushks38/LeetCode/tree/master/1450-number-of-students-doing-homework-at-a-given-time) |
 | [1550-three-consecutive-odds](https://github.com/aayushks38/LeetCode/tree/master/1550-three-consecutive-odds) |
 | [1572-matrix-diagonal-sum](https://github.com/aayushks38/LeetCode/tree/master/1572-matrix-diagonal-sum) |
+| [1642-furthest-building-you-can-reach](https://github.com/aayushks38/LeetCode/tree/master/1642-furthest-building-you-can-reach) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/aayushks38/LeetCode/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1840-maximum-building-height](https://github.com/aayushks38/LeetCode/tree/master/1840-maximum-building-height) |
 | [1909-remove-one-element-to-make-the-array-strictly-increasing](https://github.com/aayushks38/LeetCode/tree/master/1909-remove-one-element-to-make-the-array-strictly-increasing) |
@@ -379,6 +380,7 @@
 | ------- |
 | [0621-task-scheduler](https://github.com/aayushks38/LeetCode/tree/master/0621-task-scheduler) |
 | [0912-sort-an-array](https://github.com/aayushks38/LeetCode/tree/master/0912-sort-an-array) |
+| [1642-furthest-building-you-can-reach](https://github.com/aayushks38/LeetCode/tree/master/1642-furthest-building-you-can-reach) |
 | [2500-delete-greatest-value-in-each-row](https://github.com/aayushks38/LeetCode/tree/master/2500-delete-greatest-value-in-each-row) |
 | [2551-put-marbles-in-bags](https://github.com/aayushks38/LeetCode/tree/master/2551-put-marbles-in-bags) |
 ## Greedy
@@ -388,6 +390,7 @@
 | [0621-task-scheduler](https://github.com/aayushks38/LeetCode/tree/master/0621-task-scheduler) |
 | [0881-boats-to-save-people](https://github.com/aayushks38/LeetCode/tree/master/0881-boats-to-save-people) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/aayushks38/LeetCode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+| [1642-furthest-building-you-can-reach](https://github.com/aayushks38/LeetCode/tree/master/1642-furthest-building-you-can-reach) |
 | [2551-put-marbles-in-bags](https://github.com/aayushks38/LeetCode/tree/master/2551-put-marbles-in-bags) |
 | [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/aayushks38/LeetCode/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
 ## Least Common Multiple
