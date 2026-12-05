@@ -112,6 +112,7 @@
 | [0696-count-binary-substrings](https://github.com/aayushks38/LeetCode/tree/master/0696-count-binary-substrings) |
 | [0752-open-the-lock](https://github.com/aayushks38/LeetCode/tree/master/0752-open-the-lock) |
 | [0831-masking-personal-information](https://github.com/aayushks38/LeetCode/tree/master/0831-masking-personal-information) |
+| [0921-minimum-add-to-make-parentheses-valid](https://github.com/aayushks38/LeetCode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 ## Math
 |  |
 | ------- |
@@ -382,6 +383,7 @@
 | [0134-gas-station](https://github.com/aayushks38/LeetCode/tree/master/0134-gas-station) |
 | [0621-task-scheduler](https://github.com/aayushks38/LeetCode/tree/master/0621-task-scheduler) |
 | [0881-boats-to-save-people](https://github.com/aayushks38/LeetCode/tree/master/0881-boats-to-save-people) |
+| [0921-minimum-add-to-make-parentheses-valid](https://github.com/aayushks38/LeetCode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [2551-put-marbles-in-bags](https://github.com/aayushks38/LeetCode/tree/master/2551-put-marbles-in-bags) |
 | [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/aayushks38/LeetCode/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
 ## Least Common Multiple
@@ -439,6 +441,7 @@
 | [0682-baseball-game](https://github.com/aayushks38/LeetCode/tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/aayushks38/LeetCode/tree/master/0735-asteroid-collision) |
 | [0897-increasing-order-search-tree](https://github.com/aayushks38/LeetCode/tree/master/0897-increasing-order-search-tree) |
+| [0921-minimum-add-to-make-parentheses-valid](https://github.com/aayushks38/LeetCode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/aayushks38/LeetCode/tree/master/1944-number-of-visible-people-in-a-queue) |
 ## Monotonic Stack
 |  |
@@ -519,6 +522,7 @@
 | ------- |
 | [0020-valid-parentheses](https://github.com/aayushks38/LeetCode/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/aayushks38/LeetCode/tree/master/0032-longest-valid-parentheses) |
+| [0921-minimum-add-to-make-parentheses-valid](https://github.com/aayushks38/LeetCode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 ## Bidirectional Search
 |  |
 | ------- |
