@@ -59,6 +59,7 @@
 | [0896-monotonic-array](https://github.com/aayushks38/LeetCode/tree/master/0896-monotonic-array) |
 | [0912-sort-an-array](https://github.com/aayushks38/LeetCode/tree/master/0912-sort-an-array) |
 | [1184-distance-between-bus-stops](https://github.com/aayushks38/LeetCode/tree/master/1184-distance-between-bus-stops) |
+| [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/aayushks38/LeetCode/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1266-minimum-time-visiting-all-points](https://github.com/aayushks38/LeetCode/tree/master/1266-minimum-time-visiting-all-points) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/aayushks38/LeetCode/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
 | [1380-lucky-numbers-in-a-matrix](https://github.com/aayushks38/LeetCode/tree/master/1380-lucky-numbers-in-a-matrix) |
@@ -146,6 +147,7 @@
 | [0858-mirror-reflection](https://github.com/aayushks38/LeetCode/tree/master/0858-mirror-reflection) |
 | [0891-sum-of-subsequence-widths](https://github.com/aayushks38/LeetCode/tree/master/0891-sum-of-subsequence-widths) |
 | [1017-convert-to-base-2](https://github.com/aayushks38/LeetCode/tree/master/1017-convert-to-base-2) |
+| [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/aayushks38/LeetCode/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1266-minimum-time-visiting-all-points](https://github.com/aayushks38/LeetCode/tree/master/1266-minimum-time-visiting-all-points) |
 | [1276-number-of-burgers-with-no-waste-of-ingredients](https://github.com/aayushks38/LeetCode/tree/master/1276-number-of-burgers-with-no-waste-of-ingredients) |
 | [1344-angle-between-hands-of-a-clock](https://github.com/aayushks38/LeetCode/tree/master/1344-angle-between-hands-of-a-clock) |
@@ -390,6 +392,7 @@
 | [0621-task-scheduler](https://github.com/aayushks38/LeetCode/tree/master/0621-task-scheduler) |
 | [0881-boats-to-save-people](https://github.com/aayushks38/LeetCode/tree/master/0881-boats-to-save-people) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/aayushks38/LeetCode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+| [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/aayushks38/LeetCode/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1642-furthest-building-you-can-reach](https://github.com/aayushks38/LeetCode/tree/master/1642-furthest-building-you-can-reach) |
 | [2551-put-marbles-in-bags](https://github.com/aayushks38/LeetCode/tree/master/2551-put-marbles-in-bags) |
 | [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/aayushks38/LeetCode/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
