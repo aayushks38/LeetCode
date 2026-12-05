@@ -29,7 +29,6 @@ class Solution {
                 int leftValue = nums[left];
                 int rightValue = nums[right];
 
-                // Skip duplicate values
                 while (left < nums.length && nums[left] == leftValue) {
                     left++;
                 }
