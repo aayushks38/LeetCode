@@ -253,6 +253,7 @@
 | [0191-number-of-1-bits](https://github.com/aayushks38/LeetCode/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/aayushks38/LeetCode/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/aayushks38/LeetCode/tree/master/0268-missing-number) |
+| [0338-counting-bits](https://github.com/aayushks38/LeetCode/tree/master/0338-counting-bits) |
 | [0342-power-of-four](https://github.com/aayushks38/LeetCode/tree/master/0342-power-of-four) |
 ## Sliding Window
 |  |
@@ -431,6 +432,7 @@
 | [0213-house-robber-ii](https://github.com/aayushks38/LeetCode/tree/master/0213-house-robber-ii) |
 | [0221-maximal-square](https://github.com/aayushks38/LeetCode/tree/master/0221-maximal-square) |
 | [0322-coin-change](https://github.com/aayushks38/LeetCode/tree/master/0322-coin-change) |
+| [0338-counting-bits](https://github.com/aayushks38/LeetCode/tree/master/0338-counting-bits) |
 ## Stack
 |  |
 | ------- |
