@@ -117,6 +117,7 @@
 | [0696-count-binary-substrings](https://github.com/aayushks38/LeetCode/tree/master/0696-count-binary-substrings) |
 | [0752-open-the-lock](https://github.com/aayushks38/LeetCode/tree/master/0752-open-the-lock) |
 | [0831-masking-personal-information](https://github.com/aayushks38/LeetCode/tree/master/0831-masking-personal-information) |
+| [0838-push-dominoes](https://github.com/aayushks38/LeetCode/tree/master/0838-push-dominoes) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/aayushks38/LeetCode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [2785-sort-vowels-in-a-string](https://github.com/aayushks38/LeetCode/tree/master/2785-sort-vowels-in-a-string) |
 ## Math
@@ -195,6 +196,7 @@
 | [0349-intersection-of-two-arrays](https://github.com/aayushks38/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/aayushks38/LeetCode/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0696-count-binary-substrings](https://github.com/aayushks38/LeetCode/tree/master/0696-count-binary-substrings) |
+| [0838-push-dominoes](https://github.com/aayushks38/LeetCode/tree/master/0838-push-dominoes) |
 | [0876-middle-of-the-linked-list](https://github.com/aayushks38/LeetCode/tree/master/0876-middle-of-the-linked-list) |
 | [0881-boats-to-save-people](https://github.com/aayushks38/LeetCode/tree/master/0881-boats-to-save-people) |
 | [2570-merge-two-2d-arrays-by-summing-values](https://github.com/aayushks38/LeetCode/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
@@ -440,6 +442,7 @@
 | [0221-maximal-square](https://github.com/aayushks38/LeetCode/tree/master/0221-maximal-square) |
 | [0322-coin-change](https://github.com/aayushks38/LeetCode/tree/master/0322-coin-change) |
 | [0338-counting-bits](https://github.com/aayushks38/LeetCode/tree/master/0338-counting-bits) |
+| [0838-push-dominoes](https://github.com/aayushks38/LeetCode/tree/master/0838-push-dominoes) |
 ## Stack
 |  |
 | ------- |
