@@ -133,6 +133,7 @@
 | [0048-rotate-image](https://github.com/aayushks38/LeetCode/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/aayushks38/LeetCode/tree/master/0050-powx-n) |
 | [0067-add-binary](https://github.com/aayushks38/LeetCode/tree/master/0067-add-binary) |
+| [0070-climbing-stairs](https://github.com/aayushks38/LeetCode/tree/master/0070-climbing-stairs) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/aayushks38/LeetCode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0202-happy-number](https://github.com/aayushks38/LeetCode/tree/master/0202-happy-number) |
 | [0204-count-primes](https://github.com/aayushks38/LeetCode/tree/master/0204-count-primes) |
@@ -435,6 +436,7 @@
 | [0010-regular-expression-matching](https://github.com/aayushks38/LeetCode/tree/master/0010-regular-expression-matching) |
 | [0032-longest-valid-parentheses](https://github.com/aayushks38/LeetCode/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/aayushks38/LeetCode/tree/master/0042-trapping-rain-water) |
+| [0070-climbing-stairs](https://github.com/aayushks38/LeetCode/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/aayushks38/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0152-maximum-product-subarray](https://github.com/aayushks38/LeetCode/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/aayushks38/LeetCode/tree/master/0198-house-robber) |
@@ -672,4 +674,8 @@
 |  |
 | ------- |
 | [0881-boats-to-save-people](https://github.com/aayushks38/LeetCode/tree/master/0881-boats-to-save-people) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/aayushks38/LeetCode/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
