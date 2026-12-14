@@ -50,6 +50,7 @@
 | [0704-binary-search](https://github.com/aayushks38/LeetCode/tree/master/0704-binary-search) |
 | [0735-asteroid-collision](https://github.com/aayushks38/LeetCode/tree/master/0735-asteroid-collision) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/aayushks38/LeetCode/tree/master/0744-find-smallest-letter-greater-than-target) |
+| [0746-min-cost-climbing-stairs](https://github.com/aayushks38/LeetCode/tree/master/0746-min-cost-climbing-stairs) |
 | [0752-open-the-lock](https://github.com/aayushks38/LeetCode/tree/master/0752-open-the-lock) |
 | [0766-toeplitz-matrix](https://github.com/aayushks38/LeetCode/tree/master/0766-toeplitz-matrix) |
 | [0812-largest-triangle-area](https://github.com/aayushks38/LeetCode/tree/master/0812-largest-triangle-area) |
@@ -444,6 +445,7 @@
 | [0221-maximal-square](https://github.com/aayushks38/LeetCode/tree/master/0221-maximal-square) |
 | [0322-coin-change](https://github.com/aayushks38/LeetCode/tree/master/0322-coin-change) |
 | [0338-counting-bits](https://github.com/aayushks38/LeetCode/tree/master/0338-counting-bits) |
+| [0746-min-cost-climbing-stairs](https://github.com/aayushks38/LeetCode/tree/master/0746-min-cost-climbing-stairs) |
 | [0838-push-dominoes](https://github.com/aayushks38/LeetCode/tree/master/0838-push-dominoes) |
 ## Stack
 |  |
