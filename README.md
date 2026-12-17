@@ -702,4 +702,8 @@
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/aayushks38/LeetCode/tree/master/0416-partition-equal-subset-sum) |
+## Database
+|  |
+| ------- |
+| [0183-customers-who-never-order](https://github.com/aayushks38/LeetCode/tree/master/0183-customers-who-never-order) |
 <!---LeetCode Topics End-->
