@@ -125,6 +125,7 @@
 | [0831-masking-personal-information](https://github.com/aayushks38/LeetCode/tree/master/0831-masking-personal-information) |
 | [0838-push-dominoes](https://github.com/aayushks38/LeetCode/tree/master/0838-push-dominoes) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/aayushks38/LeetCode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+| [1143-longest-common-subsequence](https://github.com/aayushks38/LeetCode/tree/master/1143-longest-common-subsequence) |
 | [2785-sort-vowels-in-a-string](https://github.com/aayushks38/LeetCode/tree/master/2785-sort-vowels-in-a-string) |
 ## Math
 |  |
@@ -460,6 +461,7 @@
 | [0416-partition-equal-subset-sum](https://github.com/aayushks38/LeetCode/tree/master/0416-partition-equal-subset-sum) |
 | [0746-min-cost-climbing-stairs](https://github.com/aayushks38/LeetCode/tree/master/0746-min-cost-climbing-stairs) |
 | [0838-push-dominoes](https://github.com/aayushks38/LeetCode/tree/master/0838-push-dominoes) |
+| [1143-longest-common-subsequence](https://github.com/aayushks38/LeetCode/tree/master/1143-longest-common-subsequence) |
 ## Stack
 |  |
 | ------- |
@@ -707,4 +709,8 @@
 | ------- |
 | [0183-customers-who-never-order](https://github.com/aayushks38/LeetCode/tree/master/0183-customers-who-never-order) |
 | [0577-employee-bonus](https://github.com/aayushks38/LeetCode/tree/master/0577-employee-bonus) |
+## Longest Common Subsequence
+|  |
+| ------- |
+| [1143-longest-common-subsequence](https://github.com/aayushks38/LeetCode/tree/master/1143-longest-common-subsequence) |
 <!---LeetCode Topics End-->
