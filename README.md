@@ -127,6 +127,7 @@
 | [0831-masking-personal-information](https://github.com/aayushks38/LeetCode/tree/master/0831-masking-personal-information) |
 | [0838-push-dominoes](https://github.com/aayushks38/LeetCode/tree/master/0838-push-dominoes) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/aayushks38/LeetCode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/aayushks38/LeetCode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1143-longest-common-subsequence](https://github.com/aayushks38/LeetCode/tree/master/1143-longest-common-subsequence) |
 | [2785-sort-vowels-in-a-string](https://github.com/aayushks38/LeetCode/tree/master/2785-sort-vowels-in-a-string) |
 ## Math
@@ -487,6 +488,7 @@
 | [0735-asteroid-collision](https://github.com/aayushks38/LeetCode/tree/master/0735-asteroid-collision) |
 | [0897-increasing-order-search-tree](https://github.com/aayushks38/LeetCode/tree/master/0897-increasing-order-search-tree) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/aayushks38/LeetCode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/aayushks38/LeetCode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/aayushks38/LeetCode/tree/master/1944-number-of-visible-people-in-a-queue) |
 ## Monotonic Stack
 |  |
